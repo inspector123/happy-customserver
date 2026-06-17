@@ -1,6 +1,6 @@
 import { RoundButton } from "@/components/RoundButton";
 import { useAuth } from "@/auth/AuthContext";
-import { Text, View, Image, Platform } from "react-native";
+import { Text, View, Image, Platform, Pressable } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import * as React from 'react';
 import { encodeBase64 } from "@/encryption/base64";
@@ -101,6 +101,14 @@ function NotAuthenticated() {
                             display="inverted"
                         />
                     </View>
+                    <Pressable
+                        style={styles.serverConfigLink}
+                        onPress={() => router.push('/server')}
+                    >
+                        <Text style={styles.serverConfigText}>
+                            {t('server.serverConfiguration')}
+                        </Text>
+                    </Pressable>
                 </>
             )}
         </View>
@@ -161,6 +169,14 @@ function NotAuthenticated() {
                                     display="inverted"
                                 />
                             </View>
+                            <Pressable
+                                style={styles.serverConfigLink}
+                                onPress={() => router.push('/server')}
+                            >
+                                <Text style={styles.serverConfigText}>
+                                    {t('server.serverConfiguration')}
+                                </Text>
+                            </Pressable>
                         </>)
                     }
                 </View>
@@ -209,6 +225,16 @@ const styles = StyleSheet.create((theme) => ({
         marginBottom: 16,
     },
     buttonContainerSecondary: {
+    },
+    serverConfigLink: {
+        paddingVertical: 12,
+        paddingHorizontal: 24,
+    },
+    serverConfigText: {
+        ...Typography.default(),
+        fontSize: 14,
+        color: theme.colors.textLink,
+        textAlign: 'center',
     },
     // Landscape styles
     landscapeContainer: {

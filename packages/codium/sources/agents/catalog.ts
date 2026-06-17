@@ -32,6 +32,13 @@ export const AGENT_MODELS: AgentModel[] = [
         model: 'sonnet',
     },
     {
+        id: 'claude-fable',
+        engine: 'claude',
+        label: 'Fable',
+        group: 'Anthropic',
+        model: 'fable',
+    },
+    {
         id: 'claude-opus',
         engine: 'claude',
         label: 'Opus',

@@ -77,7 +77,10 @@ export function getGeminiPermissionModes(translate: Translate): PermissionMode[]
 export function getClaudeModelModes(): ModelMode[] {
     return [
         { key: 'default', name: 'default model', description: null },
+        { key: 'claude-fable-5[1m]', name: 'fable 5', description: '1M context' },
         { key: 'opus', name: 'opus 4.8', description: null },
+        { key: 'claude-opus-4-7[1m]', name: 'opus 4.7', description: '1M context' },
+        { key: 'claude-opus-4-6[1m]', name: 'opus 4.6', description: '1M context' },
         { key: 'sonnet', name: 'sonnet 4.6', description: null },
         { key: 'haiku', name: 'haiku 4.5', description: null },
     ];
